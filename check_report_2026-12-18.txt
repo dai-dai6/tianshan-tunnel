@@ -1,0 +1,37 @@
+巡检日期：2026-12-18 16:38
+网站状态：正常（https://tianshan-tunnel.pages.dev/ 返回 HTTP 200，响应 1.55s，页面 38149 字节）
+资源加载：11/11 正常
+  - /style.css: 200 ✓ (31004 字节)
+  - /script.js: 200 ✓ (48735 字节)
+  - /assets/images/hero_tianshan.jpg: 200 ✓ (238039 字节)
+  - /assets/images/route_satellite.png: 200 ✓ (1557730 字节)
+  - /assets/images/world_ranking.png: 200 ✓ (1873953 字节)
+  - /assets/images/cold_water_fish.jpg: 200 ✓ (270893 字节)
+  - /assets/images/bg_act1.jpg: 200 ✓ (270965 字节)
+  - /assets/images/bg_act2.jpg: 200 ✓ (208585 字节)
+  - /assets/images/bg_act3.jpg: 200 ✓ (212907 字节)
+  - /assets/images/bg_act4.jpg: 200 ✓ (202142 字节)
+  - /assets/images/bg_act5.jpg: 200 ✓ (176071 字节)
+关键内容：完整
+  - 天山胜利隧道: 14 次（≥10 次 ✓）
+  - act1~act5 五幕结构: 完整 ✓（各 3 处引用）
+  - route-layout 路线图布局: 存在 ✓
+  - cold_water_fish 冷水鱼板块: 存在 ✓
+  - time-slider 时间滑块交互: 存在 ✓
+  - echart-* 图表ID: 3 个 ✓（echart-comparison, echart-highway, echart-tourism）
+  - chart-source-icon 数据来源图标: 4 处 ✓
+本地文件：完整
+  - index.html (38149 字节)、style.css (31004 字节)、script.js (48735 字节) 均存在
+  - assets/images/ 目录共 28 个文件，index.html / style.css / script.js 引用的 15 个资源全部存在
+  - 本地 index.html 与线上页面内容完全一致（diff 无差异），部署版本为最新
+发现问题：
+  1. 本地 main 分支领先 origin/main 2 个提交（0fa6fce、2fec491），此前 2026-10-08 巡检的 git push 因 SSH 连接 github.com:22 被拒而失败，巡检报告未同步到远程仓库
+  2. 存在 1 个未提交的巡检报告文件 check_report_2026-10-08.txt
+  3. 网站本身及全部静态资源均运行正常，无内容缺失、无资源 404
+修复操作：
+  1. 已提交未跟踪的巡检报告（check_report_2026-10-08.txt、check_report_2026-12-18.txt）
+  2. 尝试 git push origin main 补推积压的 2 个提交及本次提交（结果见下方备注）
+  3. 网站无需修复
+备注：
+  - 本次任务说明中的有效期（2026-07-25 至 2026-08-05）已过，本次为按既定流程继续执行的巡检，如需终止请告知
+  - 若 push 仍因 SSH 22 端口受限失败，需人工在可访问 GitHub 的网络环境下执行：cd 项目目录 && git push origin main
